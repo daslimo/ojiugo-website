@@ -12,7 +12,7 @@ site_theme: "contrast"
 title: "Ojiugo"
 title_separator          : "-"
 name: &name "Ojiugo"
-description: &description "Media production, individualised support and specialist consulting in Queensland."
+description: &description "Media production, home care, web design, consulting and solar panel recovery in Queensland."
 url: "https://ojiugo.com.au"
 
 baseurl: ""
@@ -86,7 +86,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : /assets/ojiugo/images/filming.webp   # Social media default site image (lives in /images/)
+og_image                 : /assets/ojiugo/images/stock-architecture.webp   # Social media default site image (lives in /images/)
 og_description           :  # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
@@ -321,4 +321,3 @@ compress_html:
   comments: ["<!-- ", " -->"]
   ignore:
     envs: development
-
