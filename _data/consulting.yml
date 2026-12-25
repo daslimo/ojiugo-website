@@ -1,0 +1,7 @@
+# Paste your real public Calendly event link or Google Calendar appointment booking URL.
+# Blank = email booking request. Do not guess a private or unpublished URL.
+booking_url: ""
+# Optional, after approving your fees and payment arrangements.
+payment_url: ""
+email: "akpudougo@gmail.com"
+fee_note: "Fees and duration confirmed by email before payment."
