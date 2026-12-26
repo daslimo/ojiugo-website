@@ -134,5 +134,5 @@ figcaption{font-size:.69rem;color:var(--muted);padding:8px 10px;background:#f4f6
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 .image-disclosure{font-size:.76rem;margin-top:15px;color:var(--muted)}
 
-/* Equal portrait treatment for both co-directors. */
+/* Equal portrait treatment for both Directors. */
 .leader-photo{object-position:center 18%}

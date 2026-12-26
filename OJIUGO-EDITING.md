@@ -26,7 +26,7 @@ The old `assets/ojiugo/site.css` may still exist in your cloned repository.
 It is not loaded by the new layout. Edit the CSS in `_includes/ojiugo-site.css`.
 
 The new real portraits supplied by Ugo are used only on About. Monique Ally
-is listed as co-director. Web Design and Sustainability use info@ojiugo.com.au;
+is listed as Director. Web Design and Sustainability use info@ojiugo.com.au;
 Home Care uses homecare@ojiugo.com.au. Media and Consulting addresses are retained.
 
 Solar collection is advertised within 48 hours after confirmed booking,
