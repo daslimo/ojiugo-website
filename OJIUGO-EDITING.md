@@ -1,14 +1,13 @@
-# Ojiugo website maintenance
+# Ojiugo website maintenance — V5
 
-This release updates the company-facing presentation and content while keeping
-the existing Academic Pages / Jekyll repository, MIT licence, Gemfile, template
-Sass and JavaScript, and GitHub Actions deployment workflow. Template samples
-remain excluded from the published site. No changes to DNS or GitHub settings
-are included.
+The approved V4 preview design is preserved. V5 embeds the stylesheet in each
+Jekyll-generated page instead of loading the previously cached external CSS.
+The current repository's Gemfile, workflow, MIT licence, DNS, and consulting
+booking data are not changed.
 
-## Where to edit
+## Edit content in VS Code
 
-| Content | File |
+| Item | File |
 |---|---|
 | Home | `index.html` |
 | Media Productions | `media/index.html` |
@@ -16,42 +15,24 @@ are included.
 | Web Design | `web-design/index.html` |
 | Consulting | `consulting/index.html` |
 | Sustainability | `sustainability/index.html` |
-| About and leadership | `about/index.html` |
+| About and directors | `about/index.html` |
 | Contact | `contact/index.html` |
-| Privacy | `privacy/index.html` |
-| Header, navigation and footer | `_layouts/ojiugo.html` |
-| Colours and appearance | `assets/ojiugo/site.css` |
-| Photographs and logos | `assets/ojiugo/images/` |
-| Booking settings (retained in your repository) | `_data/consulting.yml` |
-| Domain and Jekyll settings | `_config.yml` |
+| Navigation and footer | `_layouts/ojiugo.html` |
+| **Design and colours** | `_includes/ojiugo-site.css` |
+| Images | `assets/ojiugo/images/` |
+| Existing booking configuration | `_data/consulting.yml` |
 
-## Before publishing
+The old `assets/ojiugo/site.css` may still exist in your cloned repository.
+It is not loaded by the new layout. Edit the CSS in `_includes/ojiugo-site.css`.
 
-- Monique is listed by first name as co-director, without a fabricated biography
-  or image. Confirm her preferred full public name and portrait before adding them.
-- The web design and sustainability enquiry buttons temporarily use the supplied
-  Media Productions email. Replace it with appropriate inboxes if desired.
-- Existing consulting booking configuration was intentionally not overwritten.
-  Add the actual public Calendly or Google Calendar event URL in the existing
-  `_data/consulting.yml`; until then the booking button requests an appointment
-  by email. Verify the recipient, fees and terms. Do not put private payment or
-  calendar credentials in the public repository.
-- Used solar panel services are presented as collection and recycling/disposal
-  enquiries with acceptance and availability subject to confirmation. Confirm
-  operational scope, facility arrangements and any applicable obligations before
-  accepting collections, and verify the coverage and disposal acceptance.
-  No rooftop removal, electrical work, batteries or verified recycling rates are
-  advertised. The SDGs are stated as aims, not outcomes or UN endorsement.
-- Service visuals are new AI-generated stock-style illustrations. They do not
-  depict staff, existing clients, facilities or completed engagements.
-- Keep Home Care's unregistered NDIS provider statement accurate. Verify public
-  contact information, privacy content and the ABN.
-- GitHub Pages has restrictions on commercial sites and online transactions;
-  confirm the intended public hosting complies with its terms.
+The new real portraits supplied by Ugo are used only on About. Monique Ally
+is listed as co-director. Web Design and Sustainability use info@ojiugo.com.au;
+Home Care uses homecare@ojiugo.com.au. Media and Consulting addresses are retained.
 
-## Testing and deployment
+Solar collection is advertised within 48 hours after confirmed booking,
+subject to service area and safe access. No rooftop removal, electrical work
+or collection of solar batteries is advertised. Confirm applicable obligations
+and receiving facility arrangements and any fees before accepting jobs.
 
-This release has had YAML and route/link validation with a static render. A
-full Jekyll build and live browser test must be verified in the deployment
-workflow and on the published website. The optional offline preview is generated
-from the same source using the current booking-email fallback.
+The optional offline preview is derived from the same source and style.
+Check the live GitHub Actions build after uploading. No DNS change is needed.

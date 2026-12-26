@@ -12,8 +12,11 @@
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:image" content="{{ '/assets/ojiugo/images/stock-architecture.webp' | absolute_url }}">
   <meta name="theme-color" content="#ffffff">
+  <meta name="ojiugo-release" content="v5">
   <link rel="icon" href="{{ '/assets/ojiugo/mark.svg' | relative_url }}" type="image/svg+xml">
-  <link rel="stylesheet" href="{{ '/assets/ojiugo/site.css' | relative_url }}">
+  <style id="ojiugo-styles">
+{% include ojiugo-site.css %}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -48,7 +51,7 @@
 <a href="{{ '/consulting/' | relative_url }}">Consulting</a>
 <a href="{{ '/sustainability/' | relative_url }}">Sustainability</a></div>
     <div><h2>Company</h2><a href="{{ '/about/' | relative_url }}">About us</a><a href="{{ '/contact/' | relative_url }}">Contact</a><a href="{{ '/privacy/' | relative_url }}">Privacy</a><a href="https://www.youtube.com/@theforth_dimension">YouTube</a><a href="https://www.instagram.com/ojiugohomecare/">Home Care Instagram</a></div>
-    <div><h2>Contact</h2><a href="tel:+61452275710">0452 275 710</a><p>Queensland, Australia</p><p>ABN 98 720 608 190</p></div>
+    <div><h2>Contact</h2><a href="mailto:info@ojiugo.com.au">info@ojiugo.com.au</a><a href="tel:+61452275710">0452 275 710</a><p>Queensland, Australia</p><p>ABN 98 720 608 190</p></div>
   </div>
   <div class="wrap footer-bottom"><span>© {{ site.time | date: '%Y' }} Ojiugo. All rights reserved.</span><span>Illustrative imagery is AI-generated, not client work.</span></div>
 </footer>
